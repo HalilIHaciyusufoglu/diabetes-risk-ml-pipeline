@@ -1,0 +1,60 @@
+{
+  "best_model_by_cv_roc_auc": "LogisticRegression",
+  "best_params": {
+    "clf__C": 10.0,
+    "clf__class_weight": "balanced"
+  },
+  "book_baseline_top3": {
+    "features": [
+      "Glucose",
+      "BMI",
+      "Age"
+    ],
+    "cv_accuracy": 0.7786,
+    "cv_roc_auc": 0.8355,
+    "test_accuracy": 0.7078,
+    "test_recall": 0.5185,
+    "test_f1": 0.5545,
+    "test_roc_auc": 0.7863
+  },
+  "models": [
+    {
+      "model": "LogisticRegression",
+      "cv_roc_auc": 0.8452,
+      "test_accuracy": 0.7338,
+      "test_precision": 0.6032,
+      "test_recall": 0.7037,
+      "test_f1": 0.6496,
+      "test_roc_auc": 0.8124
+    },
+    {
+      "model": "SVC",
+      "cv_roc_auc": 0.8433,
+      "test_accuracy": 0.7013,
+      "test_precision": 0.5909,
+      "test_recall": 0.4815,
+      "test_f1": 0.5306,
+      "test_roc_auc": 0.8137
+    },
+    {
+      "model": "RandomForest",
+      "cv_roc_auc": 0.8404,
+      "test_accuracy": 0.7273,
+      "test_precision": 0.5833,
+      "test_recall": 0.7778,
+      "test_f1": 0.6667,
+      "test_roc_auc": 0.813
+    },
+    {
+      "model": "GradientBoosting",
+      "cv_roc_auc": 0.8298,
+      "test_accuracy": 0.7078,
+      "test_precision": 0.6047,
+      "test_recall": 0.4815,
+      "test_f1": 0.5361,
+      "test_roc_auc": 0.8099
+    }
+  ],
+  "train_size": 614,
+  "test_size": 154
+}
